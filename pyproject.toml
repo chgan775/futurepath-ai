@@ -1,0 +1,12 @@
+[project]
+name = "futurepath-ai"
+version = "0.1.0"
+description = "FuturePath AI career readiness platform"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+streamlit = [
+    "streamlit",
+    "pandas",
+]
